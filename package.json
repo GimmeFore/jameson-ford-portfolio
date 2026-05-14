@@ -1,0 +1,13 @@
+{
+  "name": "jameson-ford-portfolio",
+  "version": "1.0.0",
+  "description": "Portfolio website for Jameson Ford",
+  "private": true,
+  "scripts": {
+    "lint": "echo 'No linting configured'",
+    "test": "echo 'No tests configured'"
+  },
+  "dependencies": {
+    "@vercel/analytics": "^1.4.1"
+  }
+}
